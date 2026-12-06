@@ -1,0 +1,31 @@
+Licenses and attribution
+
+System Reference Document 5.1
+-----------------------------
+This project includes material from the System Reference Document 5.1
+by Wizards of the Coast LLC, licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+Source: https://dnd.wizards.com/resources/systems-reference-document
+License: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This project uses the reForged Markdown adaptation by oldmanumby:
+https://github.com/oldmanumby/dnd.srd.5.1
+
+The adaptation was converted to MediaWiki wikitext and static HTML.
+Chapter indexes, navigation, categories, and search were added.
+
+Dice D20 icon
+-------------
+Dice D20 from Font Awesome Free 6.7.2, copyright 2024 Fonticons, Inc.
+Distributed under CC BY 4.0. The original SVG is used as the site logo
+and favicon.
+
+Icon: https://fontawesome.com/icons/dice-d20
+License: https://creativecommons.org/licenses/by/4.0/legalcode
+
+MediaWiki
+---------
+The editable deployment uses the upstream MediaWiki Docker image.
+MediaWiki and its bundled components are governed by their upstream
+licenses: https://www.mediawiki.org/wiki/Copyright
