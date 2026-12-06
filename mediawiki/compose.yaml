@@ -1,0 +1,11 @@
+services:
+  wiki:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      WIKI_ADMIN_PASSWORD: ${WIKI_ADMIN_PASSWORD:?Set WIKI_ADMIN_PASSWORD in .env}
+    volumes:
+      - wiki-data:/var/lib/srd-wiki
+volumes:
+  wiki-data:
