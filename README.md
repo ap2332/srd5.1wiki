@@ -1,5 +1,7 @@
 # D&D SRD 5.1 Wiki
 
+**English** · [繁體中文（台灣）](README.zh-TW.md) · [简体中文（中国）](README.zh-CN.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Français](README.fr.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Italiano](README.it.md) · [العربية](README.ar.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md)
+
 Read-only wiki published on ChatGPT Sites. MediaWiki 1.43 rendered the articles from the reForged SRD conversion. The static layout follows classic Vector. The search index runs in the browser.
 
 Run `node build.mjs` from this folder to regenerate `dist/` using the rendered `pages.json`. The Docker MediaWiki edition is in `mediawiki/` and uses the original wikitext.
