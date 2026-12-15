@@ -9,3 +9,5 @@ ChatGPT Sites’ta yayımlanan salt okunur wiki. MediaWiki 1.43, makaleleri reFo
 - [Markdown biçiminde reForged SRD](https://github.com/oldmanumby/dnd.srd.5.1)
 - [Wizards of the Coast SRD’si](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Fonticons, Inc. tarafından hazırlanan D20 zarı](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Projenin özgün içeriği için [MIT-0 OR 0BSD](LICENSE.md) lisanslarından birini seçebilirsiniz.

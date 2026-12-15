@@ -9,3 +9,5 @@ Run `node build.mjs` from this folder to regenerate `dist/` using the rendered `
 - [reForged SRD Markdown](https://github.com/oldmanumby/dnd.srd.5.1)
 - [Wizards of the Coast SRD](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Dice D20 by Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The original project material is licensed under your choice of [MIT-0 OR 0BSD](LICENSE.md).

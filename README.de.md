@@ -9,3 +9,5 @@ Führe in diesem Ordner `node build.mjs` aus, um `dist/` aus der gerenderten Dat
 - [reForged-SRD in Markdown](https://github.com/oldmanumby/dnd.srd.5.1)
 - [SRD von Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [D20-Würfel von Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Die eigenen Projektinhalte stehen wahlweise unter [MIT-0 OR 0BSD](LICENSE.md).

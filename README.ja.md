@@ -9,3 +9,5 @@ ChatGPT Sites で公開している閲覧専用 Wiki です。reForged による
 - [reForged 版 SRD の Markdown](https://github.com/oldmanumby/dnd.srd.5.1)
 - [Wizards of the Coast の SRD](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Fonticons, Inc. の D20 ダイス](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+このプロジェクトのオリジナル部分は、[MIT-0 OR 0BSD](LICENSE.md) のいずれかを選んで利用できます。

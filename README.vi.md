@@ -9,3 +9,5 @@ Chạy `node build.mjs` trong thư mục này để tạo lại `dist/` từ t�
 - [SRD của reForged ở định dạng Markdown](https://github.com/oldmanumby/dnd.srd.5.1)
 - [SRD của Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Xúc xắc D20 của Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0 OR 0BSD](LICENSE.md).

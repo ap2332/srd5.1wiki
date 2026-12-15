@@ -9,3 +9,5 @@
 - [SRD от reForged в Markdown](https://github.com/oldmanumby/dnd.srd.5.1)
 - [SRD от Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Кость D20 от Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Оригинальные материалы проекта доступны по одной из лицензий на выбор: [MIT-0 OR 0BSD](LICENSE.md).

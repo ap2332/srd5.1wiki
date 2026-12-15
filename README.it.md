@@ -9,3 +9,5 @@ Esegui `node build.mjs` in questa cartella per rigenerare `dist/` dal file `page
 - [SRD di reForged in Markdown](https://github.com/oldmanumby/dnd.srd.5.1)
 - [SRD di Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Dado D20 di Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Il materiale originale del progetto è distribuito con [MIT-0 OR 0BSD](LICENSE.md), a scelta.
