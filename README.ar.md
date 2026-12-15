@@ -10,4 +10,4 @@
 - [وثيقة SRD من Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [نرد D20 من Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-مواد المشروع الأصلية مرخّصة بموجب [MIT-0 OR 0BSD](LICENSE.md)، ولك اختيار أحد الترخيصين.
+مواد المشروع الأصلية مرخّصة بموجب [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)، ولك اختيار أحد الترخيصين.

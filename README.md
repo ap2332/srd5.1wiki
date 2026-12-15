@@ -10,4 +10,6 @@ Run `node build.mjs` from this folder to regenerate `dist/` using the rendered `
 - [Wizards of the Coast SRD](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Dice D20 by Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-The original project material is licensed under your choice of [MIT-0 OR 0BSD](LICENSE.md).
+The original project material is licensed under your choice of [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+This dual license applies only to original material that https://github.com/ap2332 has the right to license. Third-party code, data, assets, and notices retain their existing terms.

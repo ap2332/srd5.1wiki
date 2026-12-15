@@ -10,4 +10,4 @@ Execute `node build.mjs` nesta pasta para gerar novamente `dist/` a partir do ar
 - [SRD da Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Dado D20 da Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-O material original do projeto está disponível sob [MIT-0 OR 0BSD](LICENSE.md), à sua escolha.
+O material original do projeto está disponível sob [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), à sua escolha.

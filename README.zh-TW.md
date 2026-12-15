@@ -10,4 +10,4 @@
 - [Wizards of the Coast SRD](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Fonticons, Inc. 的 D20 骰子圖示](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-本專案的原創內容採雙授權，可擇一使用：[MIT-0 OR 0BSD](LICENSE.md)。
+本專案的原創內容採雙授權，可擇一使用：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。

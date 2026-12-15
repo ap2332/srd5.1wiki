@@ -10,4 +10,4 @@
 - [Wizards of the Coast SRD](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Fonticons, Inc. 的 D20 骰子图标](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-本项目的原创内容采用双重许可，你可以任选其一：[MIT-0 OR 0BSD](LICENSE.md)。
+本项目的原创内容采用双重许可，你可以任选其一：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。

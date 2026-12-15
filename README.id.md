@@ -10,4 +10,4 @@ Jalankan `node build.mjs` dari folder ini untuk membuat ulang `dist/` menggunaka
 - [SRD dari Wizards of the Coast](https://dnd.wizards.com/resources/systems-reference-document), CC BY 4.0
 - [Dadu D20 oleh Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Materi asli proyek ini dilisensikan dengan pilihan [MIT-0 OR 0BSD](LICENSE.md).
+Materi asli proyek ini dilisensikan dengan pilihan [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
