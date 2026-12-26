@@ -11,3 +11,5 @@ Führe in diesem Ordner `node build.mjs` aus, um `dist/` aus der gerenderten Dat
 - [D20-Würfel von Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Die eigenen Projektinhalte stehen wahlweise unter [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Diese Lizenzoptionen gelten nur für eigene Materialien, für die https://github.com/ap2332 die Lizenzrechte besitzt. Code, Daten, Medien und Hinweise Dritter behalten ihre bisherigen Lizenzbedingungen.

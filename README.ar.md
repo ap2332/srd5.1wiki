@@ -11,3 +11,5 @@
 - [نرد D20 من Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 مواد المشروع الأصلية مرخّصة بموجب [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)، ولك اختيار أحد الترخيصين.
+
+تنطبق خيارات الترخيص هذه فقط على المواد الأصلية التي يملك https://github.com/ap2332 حق ترخيصها. وتظل الشيفرة والبيانات والأصول والإشعارات التابعة لجهات أخرى خاضعة لشروطها الحالية.

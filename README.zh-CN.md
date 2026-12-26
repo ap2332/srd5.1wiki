@@ -11,3 +11,5 @@
 - [Fonticons, Inc. 的 D20 骰子图标](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 本项目的原创内容采用双重许可，你可以任选其一：[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md)。
+
+这些许可选项仅适用于 https://github.com/ap2332 有权授权的原创内容。第三方代码、数据、素材和声明仍适用其原有条款。

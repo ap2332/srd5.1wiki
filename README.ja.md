@@ -11,3 +11,5 @@ ChatGPT Sites で公開している閲覧専用 Wiki です。reForged による
 - [Fonticons, Inc. の D20 ダイス](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 このプロジェクトのオリジナル部分は、[MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) のいずれかを選んで利用できます。
+
+これらのライセンスの選択肢は、https://github.com/ap2332 がライセンスを付与できるオリジナルの素材だけに適用されます。第三者のコード、データ、素材および通知には、従来の条件が適用されます。

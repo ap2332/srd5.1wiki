@@ -11,3 +11,5 @@ Chạy `node build.mjs` trong thư mục này để tạo lại `dist/` từ t�
 - [Xúc xắc D20 của Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Nội dung gốc của dự án được cấp phép theo một trong hai giấy phép: [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Các lựa chọn giấy phép này chỉ áp dụng cho tài liệu gốc mà https://github.com/ap2332 có quyền cấp phép. Mã, dữ liệu, tài nguyên và thông báo của bên thứ ba vẫn tuân theo các điều khoản hiện có.

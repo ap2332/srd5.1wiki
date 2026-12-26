@@ -11,3 +11,5 @@ Jalankan `node build.mjs` dari folder ini untuk membuat ulang `dist/` menggunaka
 - [Dadu D20 oleh Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Materi asli proyek ini dilisensikan dengan pilihan [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md).
+
+Pilihan lisensi ini hanya berlaku untuk materi asli yang berhak dilisensikan oleh https://github.com/ap2332. Kode, data, aset, dan pemberitahuan pihak ketiga tetap tunduk pada ketentuan yang berlaku.

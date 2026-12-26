@@ -11,3 +11,5 @@ ChatGPT Sites’ta yayımlanan salt okunur wiki. MediaWiki 1.43, makaleleri reFo
 - [Fonticons, Inc. tarafından hazırlanan D20 zarı](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Projenin özgün içeriği için [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) lisanslarından birini seçebilirsiniz.
+
+Bu lisans seçenekleri yalnızca https://github.com/ap2332 tarafından lisanslanabilen özgün materyaller için geçerlidir. Üçüncü tarafların kodları, verileri, varlıkları ve bildirimleri mevcut koşullarını korur.

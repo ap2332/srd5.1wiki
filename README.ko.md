@@ -11,3 +11,5 @@ ChatGPT Sites에 게시한 읽기 전용 위키입니다. reForged에서 변환�
 - [Fonticons, Inc.의 D20 주사위](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 프로젝트의 자체 제작 부분에는 [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md) 중 하나를 선택해 적용할 수 있습니다.
+
+이 라이선스 선택지는 https://github.com/ap2332가 라이선스를 부여할 권리가 있는 자체 제작 자료에만 적용됩니다. 제3자의 코드, 데이터, 에셋 및 고지에는 기존 조건이 적용됩니다.

@@ -11,3 +11,5 @@ Esegui `node build.mjs` in questa cartella per rigenerare `dist/` dal file `page
 - [Dado D20 di Fonticons, Inc.](https://fontawesome.com/icons/dice-d20), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Il materiale originale del progetto è distribuito con [MIT-0](LICENSE-mit-0.md) OR [0BSD](LICENSE-0bsd.md), a scelta.
+
+Queste opzioni di licenza si applicano solo al materiale originale che https://github.com/ap2332 ha diritto di concedere in licenza. Codice, dati, risorse e avvisi di terzi mantengono i termini esistenti.
